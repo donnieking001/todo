@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-do List</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <div class="app-header text-center mb-10">
+        <div class="flex items-center justify-center space-x-3">
+          <div class="header-title">Task Board</div>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="36"
+            height="36"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="text-indigo-400"
+          >
+            <path
+              d="M12 22a2 2 0 0 1-2-2v-3.5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1V20a2 2 0 0 1-2 2z"
+            ></path>
+            <path d="M15 15.5V4a3 3 0 0 0-6 0v11.5"></path>
+            <path d="M9 3h6"></path>
+          </svg>
+        </div>
+        <div class="header-subtext">
+          Organize your priorities: Pending vs. Completed.
+        </div>
+      </div>
+
+      <div class="input-control-section">
+        <div class="input-field-wrapper w-full">
+          <input
+            type="text"
+            placeholder="Add a new task..."
+            class="task-input"
+            aria-label="New task input"
+          />
+        </div>
+        <div class="add-button-wrapper flex-shrink-0">
+          <div class="add-button" role="button" aria-label="Add Task">
+            Add Task
+          </div>
+        </div>
+      </div>
+
+      <div class="task-grid">
+        <div class="pending-column">
+          <div class="list-header">Pending Tasks (2)</div>
+          <div class="task-list">
+            <div class="task-item task-item-pending">
+              <div class="flex items-start flex-grow min-w-0">
+                <div
+                  class="task-checkbox"
+                  role="checkbox"
+                  aria-checked="false"
+                ></div>
+                <div class="task-content">
+                  Finalize the dark-mode color palette for the portfolio site
+                  and test accessibility contrast levels.
+                </div>
+              </div>
+              <div class="task-action" role="button" aria-label="Edit task">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"
+                  />
+                </svg>
+              </div>
+            </div>
+
+            <div class="task-item task-item-pending">
+              <div class="flex items-start flex-grow min-w-0">
+                <div
+                  class="task-checkbox"
+                  role="checkbox"
+                  aria-checked="false"
+                ></div>
+                <div class="task-content">
+                  Schedule team meeting to discuss Q4 objectives.
+                </div>
+              </div>
+              <div class="task-action" role="button" aria-label="Edit task">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"
+                  />
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="completed-column">
+          <div class="list-header">Completed Tasks (2)</div>
+          <div class="task-list">
+            <div class="task-item task-item-completed">
+              <div class="flex items-start flex-grow min-w-0">
+                <div class="task-checkbox" role="checkbox" aria-checked="true">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="white"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M20 6L9 17L4 12" />
+                  </svg>
+                </div>
+                <div class="task-content">
+                  Clean up the old CSS and switch to Tailwind for the core
+                  portfolio design.
+                </div>
+              </div>
+              <div
+                class="task-action text-gray-500 hover:text-red-500"
+                role="button"
+                aria-label="Delete task"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M18 6L6 18M6 6l12 12" />
+                </svg>
+              </div>
+            </div>
+
+            <div class="task-item task-item-completed">
+              <div class="flex items-start flex-grow min-w-0">
+                <div class="task-checkbox" role="checkbox" aria-checked="true">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="white"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M20 6L9 17L4 12" />
+                  </svg>
+                </div>
+                <div class="task-content">
+                  Prepare the initial set of project mockups in Figma.
+                </div>
+              </div>
+              <div
+                class="task-action text-gray-500 hover:text-red-500"
+                role="button"
+                aria-label="Delete task"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M18 6L6 18M6 6l12 12" />
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="app-footer">
+        <div class="summary-box">
+          <span class="summary-text">4 Total Tasks:</span>
+          <span class="summary-pending">2 Pending</span> |
+          <span class="summary-completed">2 Completed</span>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
